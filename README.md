@@ -9,7 +9,7 @@ Original course source code: [niekiran/Embedded-C](https://github.com/niekiran/E
 ## Tools
 
 - STM32CubeIDE
-- Board: STM32F407 Discovery (STM32F407VGT6)
+- Board: STM32F407 Discovery (STM32F407G-DISC1)
 
 ## Structure
 
