@@ -1,0 +1,36 @@
+# ---- macOS ----
+.DS_Store
+
+# ---- STM32CubeIDE / Eclipse workspace (machine-specific) ----
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+.settings/language.settings.xml
+
+# ---- Build output ----
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.exe
+*.out
+
+# ---- Editors ----
+.vscode/
+.idea/
+
+# ---- Raw course download (original repo + slides) ----
+downloads/
+
+
+# ---- Claude Code ----
+.claude/
+.claude-logs/
+CLAUDE.md
