@@ -19,6 +19,12 @@ int main() {
 	printf("Enter num 3: ");
 	scanf("%f", &n3);
 
-	printf("Average is: %lf", (n1 + n2 + n3) / 3);
+	printf("Average is: %f", (n1 + n2 + n3) / 3);
+
+	printf("\nEnter any key to finish the application \n");
+
+	while (getchar() != '\n');
+	getchar();
+
 	return 0;
 }
