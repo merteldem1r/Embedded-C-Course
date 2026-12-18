@@ -17,15 +17,30 @@
 
 #include <stdio.h>
 
+long long int g_data = 0xFFFEABCD11112345;
+
 int main() {
 	char c = 100;
 	printf("address of c: %p\n", &c);
 
-	char *cPtr = &c;
-	printf("data of c: %d\n", *cPtr);
+	char *cAdress = &c;
+	printf("data of c: %d\n", *cAdress);
 
-	*cPtr = 65;
-	printf("new data of c: %d\n", *cPtr);
+	*cAdress = 65;
+	printf("new data of c: %d\n", *cAdress);
+
+	// using different pointer data types
+	char *cPtr = (char*) &g_data;
+	printf("Value at address %p is %x\n", cPtr, *cPtr);
+
+	short *sPtr = (short*) &g_data;
+	printf("Value at address %p is %x\n", sPtr, *sPtr);
+
+	int *iPtr = (int*) &g_data;
+	printf("Value at address %p is %x\n", iPtr, *iPtr);
+
+	long long *lPtr = (long long*) &g_data;
+	printf("Value at address %p is %llx\n", lPtr, *lPtr);
 
 	return 0;
 }
